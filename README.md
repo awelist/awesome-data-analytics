@@ -79,6 +79,7 @@
 - [PostHog](https://posthog.com/) – Open-source product analytics platform.
 - [Heap](https://heap.io/) – Automatic event capture for behavioral analytics.
 - [Segment](https://segment.com/) – Customer data platform for analytics integration.
+- [WGO Analytics](https://wgo-analytics.com/) – Open-source, self-hostable product analytics with session recordings and error tracking.
 
 ## Web & Marketing Analytics
 
