@@ -1,32 +1,34 @@
-# Awesome Data Analytics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Data Analytics
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Foundations & Concepts](#foundations-concepts)
+- [Analytics Platforms & BI Tools](#analytics-platforms-bi-tools)
+- [Data Warehousing & OLAP](#data-warehousing-olap)
+- [SQL & Query Engines](#sql-query-engines)
+- [Data Transformation & Modeling](#data-transformation-modeling)
+- [Product & Behavioral Analytics](#product-behavioral-analytics)
+- [Web & Marketing Analytics](#web-marketing-analytics)
+- [Visualization Libraries](#visualization-libraries)
+- [Streaming & Real-Time Analytics](#streaming-real-time-analytics)
+- [Analytics Engineering](#analytics-engineering)
+- [Metrics, KPIs & Experimentation](#metrics-kpis-experimentation)
+- [Governance, Quality & Observability](#governance-quality-observability)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, platforms, frameworks, and learning resources for **data analytics**, covering descriptive, diagnostic, predictive, and prescriptive analytics across business, product, and technical domains.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Foundations & Concepts](#foundations--concepts)
-- [Analytics Platforms & BI Tools](#analytics-platforms--bi-tools)
-- [Data Warehousing & OLAP](#data-warehousing--olap)
-- [SQL & Query Engines](#sql--query-engines)
-- [Data Transformation & Modeling](#data-transformation--modeling)
-- [Product & Behavioral Analytics](#product--behavioral-analytics)
-- [Web & Marketing Analytics](#web--marketing-analytics)
-- [Visualization Libraries](#visualization-libraries)
-- [Streaming & Real-Time Analytics](#streaming--real-time-analytics)
-- [Analytics Engineering](#analytics-engineering)
-- [Metrics, KPIs & Experimentation](#metrics-kpis--experimentation)
-- [Governance, Quality & Observability](#governance-quality--observability)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Foundations & Concepts
 
@@ -133,16 +135,19 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [Mode SQL Tutorial](https://mode.com/sql-tutorial/) – Practical SQL for analytics.
 - [Google Analytics Academy](https://analytics.google.com/analytics/academy/) – Free courses on web analytics.
 - [dbt Learn](https://docs.getdbt.com/learn) – Analytics engineering tutorials.
 
 ### Guides
+
 - [Designing Analytics Systems](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/) – Foundational concepts for analytics architectures.
 - [Modern Data Stack](https://www.getdbt.com/what-is-the-modern-data-stack/) – Overview of modern analytics tooling.
 - [Product Analytics Guide](https://amplitude.com/learn) – Practical analytics guidance for product teams.
 
 ### Courses
+
 - *Data Analytics Fundamentals* – Core analytics concepts and tooling.
 - *Business Intelligence & Dashboards* – BI platform training.
 - *Analytics Engineering* – Transformations, metrics, and data models.
