@@ -114,6 +114,7 @@ toc = auto
       | - [Mode SQL Tutorial](https://mode.com/sql-tutorial/) – Practical SQL for analytics.
       | - [Google Analytics Academy](https://analytics.google.com/analytics/academy/) – Free courses on web analytics.
       | - [dbt Learn](https://docs.getdbt.com/learn) – Analytics engineering tutorials.
+      | - [Simpson’s paradox in search click rates](https://quicksummit.net/simpsons-paradox) – Interactive tutorial demonstrating how changes in mobile and desktop impression shares can reverse aggregate click-through-rate trends, with live charts, a tipping-point exercise, and an explanation of weighted averages.
     }
 
     section "Guides" {
